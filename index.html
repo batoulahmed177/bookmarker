@@ -1,0 +1,90 @@
+<html>
+<head>
+        <link rel="stylesheet" href="../css/all.min.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">    <link rel="stylesheet" href="../css/css/all.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/stylesheet.css">
+    <link rel="stylesheet" href="./css/media.css">
+
+</head>
+<body>
+  <div class="container ">
+    <div class="d-flex  align-content-center justify-content-center ">
+      <dialog id="dialouge" class="  bg-white  p-3 border rounded rounded-4">
+          <i class="fa-solid fa-circle c1"></i>
+  <i class="fa-solid fa-circle c2"></i>
+  <i class="fa-solid fa-circle c3"></i>
+  <h4>Site Name or Url is not valid, Please follow the rules below :</h4>
+  <p><span class=" border border-danger rounded rounded-circle p-1"><i class="fa-solid fa-arrow-right arrow"></i></span>Site name must contain at least 3 characters</p>
+  <p><span class=" border border-danger rounded rounded-circle p-1"><i class="fa-solid fa-arrow-right arrow"></i></span>Site URL must be a valid one</p>
+
+      </dialog>
+    </div>
+    <div class="header m-auto p-3">
+ <h1 class="title position-relative ">Bookmarker</h1>
+    </div>
+    <p>...........................................................................................................................................................................................................................................................................................................</p>
+   
+    <h2 class="h2"><i class="fa-solid fa-bookmark"></i>
+        Bookmark your favorite sites
+    <i class="fa-solid fa-bookmark"></i></h2>
+
+    <form id="bookmark-form" >
+      <div class="form-group">
+        <label for="site_name"class="fw-bold p-2" >   <i class="fa-solid fa-book-bookmark pe-2"></i>
+              Site Name</label>
+        <input oninput="checkSitename(this.value)" type="text" id="site_name" class="w-100 is-invalid border rounded-1 p-2 form-control " placeholder="Bookmark Name" />
+                  <p class=" alert alert-danger text-daner d-none">unvalid sitename</p>
+
+      </div>
+      <div class="form-group  mb-4">
+        <label for="site_url" class="fw-bold p-2 ">
+            <i class="fa-solid fa-link  label "></i>   Site URL</label>
+        <input oninput="checkSiteUrl(this.value)" type="url"  id="site_url"class="w-100 border  is-invalid p-2 form-control  " placeholder="Website URL" />
+      <p class=" alert alert-danger text-daner d-none">unvalid url</p>
+      </div>
+      <div class=" w-100 text-center">
+      <button onclick="createitems()" type="button" class=" bttn border rounded-1 px-5 btn m-auto">Submit</button>
+    </div>
+    </form>
+    <p>...........................................................................................................................................................................................................................................................................................................</div>
+
+    <table  class="bg-white">
+      <thead>
+        <tr class="bg-white">
+            <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="bookmarks_table">
+
+      </tbody>
+      
+    </table>
+    
+  </div>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+
+</body>
+</html>
